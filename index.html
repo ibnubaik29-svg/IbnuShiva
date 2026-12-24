@@ -10,7 +10,7 @@
     /* ============================================================
        KONFIGURASI TOKO — UBAH LANGSUNG DI SINI
        ============================================================ */
-    let storeOpen = false;                  // ← true = buka, false = tutup
+    let storeOpen = true;                  // ← true = buka, false = tutup
 
     const ONGKIR_DELIVERY = 3000;
     const MIN_DELIVERY_QTY = 3;
@@ -21,15 +21,15 @@
       bestseller: true → badge "Bestseller" muncul di atas gambar
     */
     const products = [
-      { id: "ubi",      name: "Es Ubi Ungu",          prices: { reguler: 6000,  jumbo: 10000 }, img: "https://ganga--link--ghhzdp9sv8hk.code.run/i/cuxa27yrrg", icon: "cup-soda",  soldOut: false, bestseller: true  },
-      { id: "jagung",   name: "Es Jagung Hawai",      prices: { reguler: 6000,  jumbo: 10000 }, img: "https://ganga--link--ghhzdp9sv8hk.code.run/i/7isxgjzm8s", icon: "ice-cream", soldOut: true, bestseller: true  },
-      { id: "stroberi", name: "Es Strobery Creamy",   prices: { jumbo: 12000 },                 img: "https://ganga--link--ghhzdp9sv8hk.code.run/i/xqk117toxh", icon: "ice-cream", soldOut: false, bestseller: false },
-      { id: "alpukat",  name: "Es Alpukat Creamy",    prices: { reguler: 6000,  jumbo: 10000 }, img: "https://ganga--link--ghhzdp9sv8hk.code.run/i/teipxrrbif", icon: "ice-cream", soldOut: false,  bestseller: false },
-      { id: "tehpoci",  name: "Es Teh Poci",          prices: { reguler: 3000,  jumbo: 5000  }, img: "https://ganga--link--ghhzdp9sv8hk.code.run/i/dro5y83qki", icon: "coffee",    soldOut: false, bestseller: false },
-      { id: "thaitea",  name: "Es Thai Tea",          prices: { reguler: 5000,  jumbo: 10000 }, img: "https://ganga--link--ghhzdp9sv8hk.code.run/i/uvxg40wxk5", icon: "milk",      soldOut: false, bestseller: false },
-      { id: "greentea", name: "Es Green Tea",         prices: { reguler: 5000,  jumbo: 10000 }, img: "https://ganga--link--ghhzdp9sv8hk.code.run/i/r6hk4snvw0", icon: "cherry",    soldOut: true, bestseller: false },
-      { id: "coklat",   name: "Es Coklat",            prices: { reguler: 5000,  jumbo: 10000 }, img: "https://ganga--link--ghhzdp9sv8hk.code.run/i/upmaclrqlb", icon: "candy",     soldOut: true, bestseller: false },
-      { id: "durian",   name: "Es Serut Durian Susu", prices: { reguler: 13000, jumbo: 18000 }, img: "https://ganga--link--ghhzdp9sv8hk.code.run/i/el2so6c65g", icon: "cookie",    soldOut: false,  bestseller: true  },
+      { id: "ubi",      name: "Es Ubi Ungu",          prices: { reguler: 6000,  jumbo: 10000 }, img: "https://files.catbox.moe/selq3o.jpg", icon: "cup-soda",  soldOut: false, bestseller: true  },
+      { id: "jagung",   name: "Es Jagung Hawai",      prices: { reguler: 6000,  jumbo: 10000 }, img: "https://files.catbox.moe/4138dh.jpg", icon: "ice-cream", soldOut: true, bestseller: true  },
+      { id: "stroberi", name: "Es Strobery Creamy",   prices: { jumbo: 12000 },                 img: "https://files.catbox.moe/40y59o.jpg", icon: "ice-cream", soldOut: false, bestseller: false },
+      { id: "alpukat",  name: "Es Alpukat Creamy",    prices: { reguler: 6000,  jumbo: 10000 }, img: "https://files.catbox.moe/tj8m0o.jpg", icon: "ice-cream", soldOut: false,  bestseller: false },
+      { id: "tehpoci",  name: "Es Teh Poci",          prices: { reguler: 3000,  jumbo: 5000  }, img: "https://files.catbox.moe/uxbal0.jpg", icon: "coffee",    soldOut: false, bestseller: false },
+      { id: "thaitea",  name: "Es Thai Tea",          prices: { reguler: 5000,  jumbo: 10000 }, img: "https://files.catbox.moe/ld8874.jpg", icon: "milk",      soldOut: false, bestseller: false },
+      { id: "greentea", name: "Es Green Tea",         prices: { reguler: 5000,  jumbo: 10000 }, img: "https://files.catbox.moe/0tescp.jpg", icon: "cherry",    soldOut: true, bestseller: false },
+      { id: "coklat",   name: "Es Coklat",            prices: { reguler: 5000,  jumbo: 10000 }, img: "https://files.catbox.moe/u48e1z.jpg", icon: "candy",     soldOut: true, bestseller: false },
+      { id: "durian",   name: "Es Serut Durian Susu", prices: { reguler: 13000, jumbo: 18000 }, img: "https://files.catbox.moe/hr2zy5.jpg", icon: "cookie",    soldOut: false,  bestseller: true  },
     ];
 
     const posts = [
